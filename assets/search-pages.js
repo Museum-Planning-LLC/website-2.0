@@ -9,7 +9,7 @@ window.SITE_SEARCH_PAGES = [
   {
     "type": "Services",
     "title": "Museum Planning Firm — Feasibility, Master &amp; Strategic Planning",
-    "desc": "Museum planning firm and consultants for institutions at any stage — feasibility, master planning, strategic planning, and exhibition design. More than 40 museums since 1999.",
+    "desc": "Museum planning, feasibility studies, exhibition design, fractional museum director, and interim executive director services. Capped $9,000 retainers and full-project consulting.",
     "url": "museum-planning-services.html"
   },
   {
@@ -552,7 +552,7 @@ window.SITE_SEARCH_PAGES = [
   {
     "type": "Page",
     "title": "Interactive Museum Exhibit Repair Service",
-    "desc": "On-site museum exhibit repair, exhibit refurbishment, and touch screen kiosk maintenance services. Rapid emergency triage, post-closure reopening resets, and $9,000 fractional retainers for museums and cities.",
+    "desc": "On-site museum exhibit repair, refurbishment, touch screen kiosk maintenance, and fractional museum director retainers. Rapid emergency triage and $9,000 reopening blocks for museums and cities.",
     "url": "museum-exhibit-repair.html"
   },
   {
