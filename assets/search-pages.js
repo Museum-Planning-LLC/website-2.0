@@ -497,6 +497,12 @@ window.SITE_SEARCH_PAGES = [
   },
   {
     "type": "Museum School",
+    "title": "How Small Cities Reopen &amp; Run a Municipal Museum Without Full-Time Staff",
+    "desc": "Inherited a historic building or local museum with no museum staff? A practical, low-overhead operational model for small cities to keep exhibits working and visitors coming through the door.",
+    "url": "museum-school/how-small-cities-reopen-a-municipal-museum.html"
+  },
+  {
+    "type": "Museum School",
     "title": "Museum Exhibition Design Part I: Planning",
     "desc": "Exhibition design planning — visitor objectives, project charter, budget, and schedule before anyone draws anything.",
     "url": "museum-school/museum-exhibition-design/exhibition-design-part-i.html"
@@ -546,7 +552,7 @@ window.SITE_SEARCH_PAGES = [
   {
     "type": "Page",
     "title": "Interactive Museum Exhibit Repair Service",
-    "desc": "Broken museum exhibits? We fix them. Broken touchscreens, kiosks, videos and interactive exhibits repaired and upgraded for city and county museums. Exhibit repairs and upgrades, $10,000–$30,000 plus travel.",
+    "desc": "On-site museum exhibit repair, exhibit refurbishment, and touch screen kiosk maintenance services. Rapid emergency triage, post-closure reopening resets, and $9,000 fractional retainers for museums and cities.",
     "url": "museum-exhibit-repair.html"
   },
   {
