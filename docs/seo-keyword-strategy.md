@@ -110,6 +110,7 @@ Sitemap priority **lower than Tier 1** (informational). Answers “what is…?�
 | `museum-school/what-is-a-museum-feasibility-study.html` | `museum-feasibility-study.html` |
 | `museum-school/what-is-a-museum-master-plan.html` | `museum-master-planning.html` |
 | `museum-school/how-to-start-a-museum.html` | `museum-planning-services.html`, contact |
+| `museum-school/ai-in-us-museums-planning-guide-2028-2031.html` — AI literacy exhibits, AI in museums planning guide (added 2026-12-09) | `museum-school/museum-artificial-intelligence.html` (links to it from callout + sidebar) |
 
 **Do not** treat Museum School URLs as primary owners for feasibility, strategic, or master planning commercial queries.
 
@@ -180,6 +181,7 @@ One primary URL per row where possible. Use body copy and internal links — not
 |-------|-----------------|-------------|
 | Future of museums | future of museums, museum relevance | `convergence-era.html` |
 | Technology & museums | AI and museums, digital transformation | `convergence-era.html`, immersive guide |
+| AI exhibits | AI literacy exhibit, AI museum exhibits, AI in US museums 2028–2031 | `museum-school/ai-in-us-museums-planning-guide-2028-2031.html` → up to `museum-school/museum-artificial-intelligence.html` |
 | Experience | museum visitor engagement | Projects, immersive guide |
 | Institutional health | museum benchmarking | `museum-vitality-index.html` |
 

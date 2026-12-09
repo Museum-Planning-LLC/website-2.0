@@ -176,7 +176,21 @@ def extract_search_keywords(rel: str, path: Path) -> str:
         return (
             "artificial intelligence AI machine learning chatbot generative AI "
             "visitor journey visitor experience service blueprint visitor ecosystem "
-            "journey map personas technology plan AI strategy AI policy build buy roadmap"
+            "journey map personas technology plan AI strategy AI policy build buy roadmap "
+            "AI exhibit AI literacy exhibit planning guide"
+        )
+    if rel == "museum-school/ai-in-us-museums-planning-guide-2028-2031.html":
+        return (
+            "artificial intelligence AI in museums AI museum exhibits AI literacy exhibit "
+            "AI education museum AI gallery planning guide 2027 2028 2029 2030 2031 "
+            "science center art museum history museum children's museum "
+            "machine learning train it yourself biased sorter teachable creature archive guide "
+            "AI versus the artist AI4K12 Five Big Ideas PISA 2029 K-12 AI guidance "
+            "school programs field trips teachers AI literacy standards "
+            "Singapore Estonia AI Leap global AI education practices "
+            "hardware software stack NVIDIA Jetson DGX Spark on-site AI server local models "
+            "offline open-weight models COPPA BIPA ADA accessibility AI policy compliance "
+            "technology freeze exhibit evaluation"
         )
     if rel != "clients/index.html":
         return ""
@@ -557,6 +571,7 @@ footer {
       <li><a href="museum-school/what-is-a-museum-feasibility-study.html">What is a museum feasibility study</a></li>
       <li><a href="museum-school/what-is-a-museum-master-plan.html">What is a museum master plan</a></li>
       <li><a href="museum-school/museum-artificial-intelligence.html">Museum AI planning</a></li>
+      <li><a href="museum-school/ai-in-us-museums-planning-guide-2028-2031.html">AI in US museums — 2028–2031 planning guide</a></li>
     </ul>
   </section>
 """

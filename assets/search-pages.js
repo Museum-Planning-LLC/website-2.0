@@ -71,7 +71,14 @@ window.SITE_SEARCH_PAGES = [
     "title": "Museum AI Planning — Where AI Helps, Where It Doesn't",
     "desc": "We map your museum, visitor ecosystem, service blueprint, and visitor journey — where AI helps, where it doesn't, and what to build. $80k–$130k + travel.",
     "url": "museum-school/museum-artificial-intelligence.html",
-    "keywords": "artificial intelligence AI machine learning chatbot generative AI visitor journey visitor experience service blueprint visitor ecosystem journey map personas technology plan AI strategy AI policy build buy roadmap"
+    "keywords": "artificial intelligence AI machine learning chatbot generative AI visitor journey visitor experience service blueprint visitor ecosystem journey map personas technology plan AI strategy AI policy build buy roadmap AI exhibit AI literacy exhibit planning guide"
+  },
+  {
+    "type": "Museum School",
+    "title": "AI Literacy Exhibits in US Museums: 2028–2031 Planning Guide",
+    "desc": "Planning guide for AI-literacy exhibits in US museums opening 2028–2029: global practices, starter exhibits, hardware, legal checklist, school programs.",
+    "url": "museum-school/ai-in-us-museums-planning-guide-2028-2031.html",
+    "keywords": "artificial intelligence AI in museums AI museum exhibits AI literacy exhibit AI education museum AI gallery planning guide 2027 2028 2029 2030 2031 science center art museum history museum children's museum machine learning train it yourself biased sorter teachable creature archive guide AI versus the artist AI4K12 Five Big Ideas PISA 2029 K-12 AI guidance school programs field trips teachers AI literacy standards Singapore Estonia AI Leap global AI education practices hardware software stack NVIDIA Jetson DGX Spark on-site AI server local models offline open-weight models COPPA BIPA ADA accessibility AI policy compliance technology freeze exhibit evaluation"
   },
   {
     "type": "Page",

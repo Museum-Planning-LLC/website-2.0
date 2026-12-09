@@ -68,7 +68,13 @@
   </url>
   <url>
     <loc>https://museumplanning.com/museum-school/museum-artificial-intelligence.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://museumplanning.com/museum-school/ai-in-us-museums-planning-guide-2028-2031.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
