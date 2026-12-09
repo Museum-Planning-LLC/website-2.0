@@ -81,6 +81,13 @@ window.SITE_SEARCH_PAGES = [
     "keywords": "artificial intelligence AI in museums AI museum exhibits AI literacy exhibit AI education museum AI gallery planning guide 2027 2028 2029 2030 2031 science center art museum history museum children's museum machine learning train it yourself biased sorter teachable creature archive guide AI versus the artist AI4K12 Five Big Ideas PISA 2029 K-12 AI guidance school programs field trips teachers AI literacy standards Singapore Estonia AI Leap global AI education practices hardware software stack NVIDIA Jetson DGX Spark on-site AI server local models offline open-weight models COPPA BIPA ADA accessibility AI policy compliance technology freeze exhibit evaluation"
   },
   {
+    "type": "PDF Download",
+    "title": "Artificial Intelligence in US Museums — 2028–2031 Planning Guide (PDF)",
+    "desc": "Download the 13-page PDF: AI-literacy exhibits, school programs, hardware and software stack, and legal checklist for museums opening 2028–2029.",
+    "url": "museum-school/ai-in-us-museums-planning-guide-2028-2031.pdf",
+    "keywords": "artificial intelligence AI in museums AI museum exhibits AI literacy exhibit AI education museum AI gallery planning guide 2027 2028 2029 2030 2031 science center art museum history museum children's museum machine learning train it yourself biased sorter teachable creature archive guide AI versus the artist AI4K12 Five Big Ideas PISA 2029 K-12 AI guidance school programs field trips teachers AI literacy standards Singapore Estonia AI Leap global AI education practices hardware software stack NVIDIA Jetson DGX Spark on-site AI server local models offline open-weight models COPPA BIPA ADA accessibility AI policy compliance technology freeze exhibit evaluation"
+  },
+  {
     "type": "Page",
     "title": "Museum Vitality Index — Museum Health Scoring Framework",
     "desc": "The Museum Vitality Index is a 0–100 composite scoring framework that benchmarks museums of all sizes using size-normalized metrics. A $500K museum with strong ratios can outrank a $25M institution.",
