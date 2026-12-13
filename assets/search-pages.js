@@ -1207,6 +1207,13 @@ window.SITE_SEARCH_PAGES = [
   },
   {
     "type": "Page",
+    "title": "When Visitor Incidents Rise — a safety plan starts with your neighbors",
+    "desc": "When visitor incidents rise, start with the campus and four local partners: fire chief, police chief, your board’s HR network, and houses of worship. Quarterly drills for fire, active shooter, robbery, and de-escalation.",
+    "url": "when-visitor-incidents-rise.html",
+    "keywords": "visitor incidents museum safety de-escalation fire drill active shooter robbery visitor services historic house handbook"
+  },
+  {
+    "type": "Page",
     "title": "Redirecting",
     "desc": "Museum Planning LLC — Redirecting.",
     "url": "work/index.html"

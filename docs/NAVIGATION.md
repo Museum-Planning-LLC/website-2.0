@@ -47,6 +47,8 @@ Articles linked from the hub (not separate nav items):
 - `immersive-museum-planning.html`
 - `museum-staff-portal.html`
 - `museum-vitality-index.html`
+- `landmark-supreme-court-decisions-museums-2026.html`
+- `when-visitor-incidents-rise.html`
 
 Set `class="active"` on **Field Notes** when the current file is any of the above or `thought-leadership.html`.
 

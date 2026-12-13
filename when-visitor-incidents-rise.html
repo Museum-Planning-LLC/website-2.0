@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="https://museumplanning.com/assets/favicon.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="https://museumplanning.com/assets/apple-touch-icon.png" sizes="180x180">
+<title>When Visitor Incidents Rise — Museum Planning LLC</title>
+<meta name="description" content="When visitor incidents rise, a safety plan starts with your campus and your neighbors: the fire chief, the police chief, your board’s HR network, and local houses of worship.">
+<link rel="canonical" href="https://museumplanning.com/when-visitor-incidents-rise.html">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Mono:wght@400;500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --deep:  #111C27;
+  --gold:  #C9A84C;
+  --cream: #F8F4EC;
+  --white: #ffffff;
+  --ink:   #1A1A1A;
+  --mid:   #5A5A5A;
+  --rule:  #D4C8B0;
+  --serif: 'Playfair Display', Georgia, serif;
+  --mono:  'DM Mono', monospace;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Lato',sans-serif;background:var(--white);color:var(--ink);font-size:17px;line-height:1.78;-webkit-font-smoothing:antialiased;}
+
+nav.site-nav{background:var(--deep);padding:0 56px;height:60px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:200;border-bottom:1px solid rgba(255,255,255,.06);}
+.nav-logo{font-family:var(--serif);font-size:15px;color:white;text-decoration:none;letter-spacing:.02em;}
+.nav-logo span{color:var(--gold);}
+.nav-links{display:flex;gap:32px;list-style:none;align-items:center;}
+.nav-links a{font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.45);text-decoration:none;transition:color .2s;}
+.nav-links a:hover,.nav-links a.active{color:var(--gold);}
+.nav-cta{background:var(--gold)!important;color:var(--deep)!important;padding:8px 20px;}
+.nav-search{position:relative;display:flex;align-items:center;}
+.search-toggle{background:none;border:none;cursor:pointer;padding:6px;color:rgba(255,255,255,.45);transition:color .2s;display:flex;align-items:center;}
+.search-toggle:hover{color:var(--gold);}
+.search-toggle svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;}
+.search-overlay{display:none;position:fixed;inset:0;background:rgba(17,28,39,.97);z-index:300;flex-direction:column;align-items:center;justify-content:flex-start;padding:80px 24px 40px;}
+.search-overlay.open{display:flex;}
+.search-close{position:absolute;top:20px;right:28px;background:none;border:none;color:rgba(255,255,255,.4);font-size:28px;cursor:pointer;font-family:var(--mono);}
+.search-input-wrap{width:100%;max-width:680px;border-bottom:2px solid var(--gold);display:flex;align-items:center;gap:16px;margin-bottom:48px;}
+.search-input-wrap svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:2;flex-shrink:0;}
+#search-input{flex:1;background:none;border:none;outline:none;font-family:var(--serif);font-size:clamp(24px,4vw,40px);color:white;padding:12px 0;caret-color:var(--gold);}
+.search-results{width:100%;max-width:680px;display:flex;flex-direction:column;gap:3px;}
+.search-result{background:rgba(255,255,255,.04);padding:20px 24px;text-decoration:none;border-left:3px solid transparent;transition:border-color .2s,background .2s;display:block;}
+.search-result:hover{border-color:var(--gold);background:rgba(201,168,76,.07);}
+.sr-type{font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;}
+.sr-title{font-family:var(--serif);font-size:18px;font-weight:700;color:white;margin-bottom:4px;}
+.sr-desc{font-size:13px;color:rgba(255,255,255,.4);line-height:1.5;}
+
+.hero{background:var(--deep);color:white;padding:76px 56px 0;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:-80px;right:-80px;width:480px;height:480px;border:1px solid rgba(201,168,76,.1);border-radius:50%;pointer-events:none;}
+.hero-inner{max-width:820px;margin:0 auto;position:relative;z-index:1;padding-bottom:48px;}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:3.5px;text-transform:uppercase;color:var(--gold);margin-bottom:22px;display:flex;align-items:center;gap:14px;animation:fadeUp .6s .05s both;}
+.eyebrow::before{content:'— ';color:var(--gold);}
+.hero h1{font-family:var(--serif);font-size:clamp(32px,4.2vw,50px);font-weight:700;line-height:1.12;color:white;max-width:760px;margin-bottom:22px;animation:fadeUp .6s .15s both;overflow-wrap:break-word;}
+.hero-deck{font-family:var(--serif);font-size:19px;font-style:italic;color:rgba(255,255,255,.55);max-width:640px;margin-bottom:36px;animation:fadeUp .6s .25s both;}
+.byline{display:flex;align-items:center;gap:14px;padding:22px 0 0;border-top:1px solid rgba(255,255,255,.1);animation:fadeUp .6s .35s both;}
+.byline-avatar{width:42px;height:42px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:17px;font-weight:700;color:var(--deep);flex-shrink:0;}
+.byline-name{font-size:14px;font-weight:700;color:rgba(255,255,255,.9);}
+.byline-name a{color:inherit;text-decoration:none;}
+.byline-name a:hover{color:var(--gold);}
+.byline-meta{font-family:var(--mono);font-size:10px;letter-spacing:1px;color:rgba(255,255,255,.35);margin-top:3px;}
+
+.body-wrap{display:grid;grid-template-columns:1fr 300px;gap:72px;max-width:1100px;margin:0 auto;padding:72px 56px 96px;}
+article,aside{min-width:0;}
+
+article p{margin-bottom:1.7em;color:#2a2a2a;font-size:16px;line-height:1.8;}
+article strong{font-weight:700;color:var(--ink);}
+article a{color:var(--deep);text-decoration:underline;text-underline-offset:3px;transition:color .2s;}
+article a:hover{color:var(--gold);}
+
+.section-hed{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--deep);margin:2.6em 0 .75em;line-height:1.18;padding-top:2em;border-top:1px solid var(--rule);position:relative;overflow-wrap:break-word;}
+.section-hed::before{content:'— ';font-family:var(--mono);font-size:14px;color:var(--gold);font-weight:400;}
+.section-hed:first-of-type{border-top:none;padding-top:0;margin-top:0;}
+
+.planning-list{list-style:none;margin:1.2em 0 2em;}
+.planning-list li{padding:14px 0 14px 20px;border-left:2px solid var(--gold);margin-bottom:12px;font-size:15px;line-height:1.72;color:#3a3a3a;}
+.planning-list li strong{color:var(--deep);}
+
+.partner-list{list-style:none;counter-reset:partner;margin:1.4em 0 2em;}
+.partner-list li{counter-increment:partner;position:relative;padding:18px 0 18px 44px;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.72;color:#3a3a3a;}
+.partner-list li:last-child{border-bottom:none;}
+.partner-list li::before{content:counter(partner);position:absolute;left:0;top:20px;font-family:var(--mono);font-size:12px;letter-spacing:1px;color:var(--gold);}
+.partner-list strong{color:var(--deep);}
+
+.table-wrap{overflow-x:auto;margin:1.6em 0 2em;-webkit-overflow-scrolling:touch;}
+.drill-table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px;}
+.drill-table th{font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);text-align:left;font-weight:500;padding:12px 14px;border-bottom:2px solid var(--gold);}
+.drill-table td{padding:14px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.65;color:#3a3a3a;}
+.drill-table td:first-child{font-family:var(--serif);font-weight:700;color:var(--deep);}
+
+.author-note{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--mid);margin-top:2.4em;padding-top:1.6em;border-top:1px solid var(--rule);}
+.author-note a{color:var(--deep);}
+
+.article-cta{background:var(--deep);padding:40px 48px;margin:2.4em 0 0;text-align:center;}
+.article-cta h3{font-family:var(--serif);font-size:26px;color:white;margin-bottom:12px;}
+.article-cta p{color:rgba(255,255,255,.55);font-size:15px;max-width:520px;margin:0 auto 8px;font-family:'Lato',sans-serif;}
+.article-cta a{color:var(--gold);}
+
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:2.4em;padding-top:2em;border-top:1px solid var(--rule);}
+.tag{font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;background:var(--cream);color:var(--mid);text-decoration:none;border:1px solid var(--rule);transition:background .2s,color .2s,border-color .2s;}
+.tag:hover{background:var(--gold);color:var(--deep);border-color:var(--gold);}
+
+aside{padding-top:8px;}
+.aside-block{background:var(--cream);border-top:2px solid var(--gold);padding:24px;margin-bottom:24px;}
+.aside-head{font-family:var(--mono);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--mid);margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--rule);}
+.aside-body{font-size:14px;line-height:1.65;color:var(--mid);}
+.aside-body p{margin-bottom:1em;}
+.aside-body p:last-child{margin-bottom:0;}
+.aside-body a{color:var(--deep);font-weight:600;}
+.aside-cta{background:var(--deep);padding:28px;margin-bottom:24px;}
+.aside-cta .aside-head{color:rgba(255,255,255,.35);border-bottom-color:rgba(255,255,255,.1);}
+.aside-cta .aside-body{color:rgba(255,255,255,.55);}
+.aside-cta .aside-body a{color:var(--gold);}
+.aside-cta a.aside-btn{display:block;background:var(--gold);color:var(--deep);text-decoration:none;padding:12px 16px;font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;text-align:center;margin-top:18px;font-weight:700;transition:opacity .2s;}
+.aside-cta a.aside-btn:hover{opacity:.85;}
+
+footer{background:var(--deep);padding:40px 56px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(201,168,76,.1);flex-wrap:wrap;gap:20px;}
+.footer-logo{font-family:var(--serif);font-size:14px;color:rgba(255,255,255,.5);}
+.footer-logo span{color:var(--gold);}
+.footer-links{display:flex;flex-wrap:wrap;gap:24px;list-style:none;}
+.footer-links a{font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.25);text-decoration:none;transition:color .2s;}
+.footer-links a:hover{color:rgba(255,255,255,.6);}
+.footer-copy{font-family:var(--mono);font-size:9px;letter-spacing:1px;color:rgba(255,255,255,.2);width:100%;text-align:center;}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+@media(max-width:860px){
+  nav.site-nav{padding:0 24px;}
+  .nav-links{display:none;}
+  .hero{padding:56px 24px 0;}
+  .body-wrap{grid-template-columns:1fr;gap:40px;padding:48px 24px 72px;}
+  aside{padding-top:0;}
+  .article-cta{padding:32px 24px;}
+  footer{padding:28px 24px;}
+}
+@media(max-width:640px){
+  .drill-table{min-width:0;}
+  .drill-table thead{display:none;}
+  .drill-table,
+  .drill-table tbody,
+  .drill-table tr,
+  .drill-table td{display:block;width:100%;}
+  .drill-table tr{padding:16px 0;border-bottom:1px solid var(--rule);}
+  .drill-table td{border:none;padding:3px 0;}
+  .drill-table td:nth-child(2)::before,
+  .drill-table td:nth-child(3)::before{font-family:var(--mono);font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);}
+  .drill-table td:nth-child(2)::before{content:'Partner';display:block;margin:8px 0 2px;}
+  .drill-table td:nth-child(3)::before{content:'What staff practice';display:block;margin:8px 0 2px;}
+}
+</style>
+<link rel="stylesheet" href="assets/nav-mobile.css">
+<link rel="stylesheet" href="assets/site-nav.css">
+<link rel="stylesheet" href="assets/site-footer.css">
+<script src="assets/ga-measurement-id.js"></script>
+<script src="assets/analytics.js" defer></script>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PGG4KV35" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<nav class="site-nav" id="site-nav">
+  <a href="index.html" class="nav-logo">Museum <span>Planning</span> LLC</a>
+  <button type="button" class="nav-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav-menu">
+    <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+  </button>
+  <ul class="nav-links" id="site-nav-menu">
+    <li><a href="museum-planning-projects.html">Projects</a></li>
+    <li><a href="museum-planning-services.html">Services</a></li>
+    <li class="nav-search"><button type="button" class="search-toggle" id="searchToggle" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button></li>
+    <li><a href="museum-planning-contact.html" class="nav-cta">Start a Conversation</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Field Notes · December 13, 2026</div>
+    <h1>When visitor incidents rise: a safety plan starts with your neighbors</h1>
+    <p class="hero-deck">Museums of every size are reporting more confrontations at the admissions desk, in the galleries, and on the grounds. You can start a good safety plan without hiring a consultant at all.</p>
+    <div class="byline">
+      <div class="byline-avatar">M</div>
+      <div>
+        <div class="byline-name"><a href="museum-planning-about.html">Mark Walhimer</a></div>
+        <div class="byline-meta">Founder and Managing Partner, Museum Planning LLC · December 13, 2026</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="body-wrap">
+<article>
+
+<h2 class="section-hed">A question we’re hearing more often</h2>
+
+<p>This month, a visitor services director at a historic house and garden wrote to us. His front-of-house team had been through several tense run-ins with visitors, and he wanted on-site training in sensitivity and de-escalation, from people who had handled these situations before.</p>
+
+<p>He isn’t the only one. Museums of every size are reporting more confrontations at the admissions desk, in the galleries and on the grounds. Staff who signed up to share a collection or a garden now spend part of their shift calming people down.</p>
+
+<p>Museum Planning doesn’t run security drills or on-site de-escalation workshops. Our part is the planning: the written policies, handbooks and training plans that tell staff what to do. But you can start a good safety plan without hiring a consultant at all. Below is the advice we gave him, expanded for any museum facing the same problem.</p>
+
+<h2 class="section-hed">Start with the campus, then train the people</h2>
+
+<p>Training works best when it rests on a plan for the site. Before scheduling a workshop, walk your campus with three questions in mind:</p>
+
+<ul class="planning-list">
+  <li><strong>Where do incidents happen?</strong> Admissions, ticket lines, gift shops, restrooms and parking areas are common flashpoints. Map yours.</li>
+  <li><strong>How do people get out?</strong> Every gallery, period room, garden path and outbuilding needs a clear exit route that staff know without thinking.</li>
+  <li><strong>Who calls whom?</strong> Decide who makes the call to 911, who meets responders at the gate, and who clears each space.</li>
+</ul>
+
+<p>This is the core of a threat-level assessment: knowing your risks, your exits and your chain of command before something goes wrong. A historic house with acres of gardens faces different problems than a downtown gallery, so the plan has to fit your site.</p>
+
+<h2 class="section-hed">Four partners already in your community</h2>
+
+<p>The best safety trainers for your museum are often local, and many will help at little or no cost.</p>
+
+<ol class="partner-list">
+  <li><strong>Your local fire chief.</strong> Ask for help setting up fire drills at least once a quarter, if they aren’t on your calendar already. Most chiefs are glad to walk your campus, point out evacuation problems and help train staff on getting visitors out safely.</li>
+  <li><strong>Your local chief of police.</strong> Work with law enforcement on active shooter and robbery response training. Officers can fit the protocols to your galleries and front-of-house spaces. You then reinforce them through regular drills.</li>
+  <li><strong>Your board’s HR network.</strong> Find out whether any board members are human resources directors at large companies. The corporate training firms those companies use will often run pro bono de-escalation workshops for nonprofits.</li>
+  <li><strong>Local houses of worship.</strong> Many congregations have already completed thorough security and de-escalation training, because they welcome the public every week. They can be generous neighbors to learn from and share notes with.</li>
+</ol>
+
+<h2 class="section-hed">Make it a habit: quarterly drills</h2>
+
+<p>A single training day fades quickly. Repetition is what makes a response automatic. Put drills on the calendar every quarter and rotate the scenario:</p>
+
+<div class="table-wrap">
+<table class="drill-table">
+  <thead>
+    <tr>
+      <th>Drill</th>
+      <th>Partner</th>
+      <th>What staff practice</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fire and evacuation</td>
+      <td>Fire department</td>
+      <td>Clearing each building and garden area, meeting at assembly points, accounting for staff and visitors</td>
+    </tr>
+    <tr>
+      <td>Active shooter</td>
+      <td>Police department</td>
+      <td>Run, hide, fight decisions, lockdown of interior spaces, communicating with responders</td>
+    </tr>
+    <tr>
+      <td>Robbery</td>
+      <td>Police department</td>
+      <td>Protecting people over property, observing and reporting, securing cash areas afterward</td>
+    </tr>
+    <tr>
+      <td>De-escalation</td>
+      <td>Corporate trainer or community partner</td>
+      <td>Calming an upset visitor, knowing when to step back, calling for backup</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<p>After each drill, take ten minutes to ask what went wrong and write it into your safety plan. New staff and seasonal volunteers should go through the plan before their first shift.</p>
+
+<h2 class="section-hed">Safety is part of the visitor experience</h2>
+
+<p>Visitors only enjoy a museum when they feel safe in it, and staff can only welcome people well when they feel supported. A safety plan, regular drills and good local partners take care of both.</p>
+
+<p>Drills cover emergencies. Everyday visitor interactions depend on staff knowing what is expected of them, and that is written policy. Through <a href="museum-courses.html">Museum Courses</a>, Museum Planning reviews your employee handbook for gaps in visitor interaction, safety and supervision, then builds visitor services training around it. Every engagement starts with a free one-hour conversation: email <a href="mailto:mark@museumplanning.com">mark@museumplanning.com</a> or call <a href="tel:4157945252">415-794-5252</a>.</p>
+
+<p class="author-note">Mark Walhimer is the founder and Managing Partner of <a href="index.html">Museum Planning, LLC</a>.</p>
+
+<div class="tags">
+  <a class="tag" href="thought-leadership.html">Field Notes</a>
+  <a class="tag" href="museum-courses.html">Museum Courses</a>
+  <a class="tag" href="museum-staff-portal.html">Staff handbook</a>
+</div>
+
+</article>
+
+<aside>
+  <div class="aside-cta">
+    <div class="aside-head">Museum Courses</div>
+    <div class="aside-body">
+      <p>Handbook review for visitor interaction, safety and supervision, then visitor services training built around what the handbook actually says.</p>
+      <p>Every engagement starts with a free one-hour conversation.</p>
+    </div>
+    <a class="aside-btn" href="museum-courses.html">Museum Courses →</a>
+  </div>
+
+  <div class="aside-block">
+    <div class="aside-head">Related</div>
+    <div class="aside-body">
+      <p><a href="museum-staff-portal.html">Staff Portal &amp; Handbook Review</a> — employee handbook audit and the policies staff are expected to follow.</p>
+      <p><a href="thought-leadership.html">Field Notes</a> — the rest of the thought-leadership series.</p>
+    </div>
+  </div>
+
+  <div class="aside-block">
+    <div class="aside-head">About the Author</div>
+    <div class="aside-body">
+      <p>Mark Walhimer is the founder and Managing Partner of <a href="index.html">Museum Planning, LLC</a>.</p>
+    </div>
+  </div>
+</aside>
+</div>
+
+<p class="privacy-strip"><a href="museum-planning-privacy.html">Privacy &amp; analytics</a></p>
+
+<footer>
+  <div class="footer-logo">Museum <span>Planning</span> LLC</div>
+  <ul class="footer-links">
+    <li><a href="museum-planning-about.html">About</a></li>
+    <li><a href="for-cities.html">For Cities</a></li>
+    <li><a href="museum-school/index.html">Museum School</a></li>
+    <li><a href="thought-leadership.html">Field Notes</a></li>
+    <li><a href="https://museums101.com" target="_blank" rel="noopener noreferrer">Museums 101</a></li>
+    <li><a href="https://museum-experiences.com" target="_blank" rel="noopener noreferrer">Museum Experiences</a></li>
+    <li><a href="https://www.linkedin.com/company/museum-planning-llc/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+    <li><a href="https://www.instagram.com/museumplanning/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+    <li><a href="https://www.facebook.com/MuseumPlanningLLC/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+    <li><a href="https://x.com/MuseumPlanning" target="_blank" rel="noopener noreferrer">X</a></li>
+    <li><a href="site-map.html">Site map</a></li>
+    <li><a href="museum-planning-contact.html">Contact</a></li>
+  </ul>
+  <div class="footer-copy">© 2026 Museum Planning LLC</div>
+</footer>
+
+<div class="search-overlay" id="searchOverlay">
+  <button type="button" class="search-close" id="searchClose">×</button>
+  <div class="search-input-wrap">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" id="search-input" placeholder="Search the site..." autocomplete="off">
+  </div>
+  <div class="search-results" id="searchResults"></div>
+</div>
+
+<script src="assets/search-pages.js"></script>
+<script src="assets/site-search.js"></script>
+<script src="assets/nav-mobile.js" defer></script>
+</body>
+</html>
