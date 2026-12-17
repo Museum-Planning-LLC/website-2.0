@@ -571,6 +571,13 @@ window.SITE_SEARCH_PAGES = [
   },
   {
     "type": "Page",
+    "title": "Museum Resurrection",
+    "desc": "Closed museum? Owner's-advocate consulting for museums that closed, stalled, or slowly stopped working. Budget review, deferred-maintenance inventory, reopening plan, and an operating model that keeps the doors open. $1,000 a day.",
+    "url": "museum-resurrection.html",
+    "keywords": "closed museum museum resurrection reopening consultant stalled museum struggling museum owner's advocate deferred maintenance where did the money go"
+  },
+  {
+    "type": "Page",
     "title": "Redirecting",
     "desc": "Museum Planning LLC — Redirecting.",
     "url": "museum-strategic-planning-consultants/index.html"

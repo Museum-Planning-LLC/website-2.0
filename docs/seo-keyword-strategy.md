@@ -173,7 +173,8 @@ One primary URL per row where possible. Use body copy and internal links — not
 | Starting a museum | Informational | `museum-school/how-to-start-a-museum.html` | Services, contact |
 | Museum employee handbook / museum staff portal | Commercial (operating museums) | `museum-staff-portal.html` | `for-cities.html`, `museum-strategic-planning.html`, contact |
 | Mark Walhimer | Brand / navigational | `museum-planning-about.html` | Home, contact |
-| Broken museum exhibits / museum exhibit repair | Commercial (city/county museums) | `museum-exhibit-repair.html` (not in nav/footer) | `for-cities.html`, contact |
+| Broken museum exhibits / museum exhibit repair | Commercial (city/county museums) | `museum-exhibit-repair.html` (not in nav/footer) | `for-cities.html`, `museum-resurrection.html`, contact |
+| Closed museum / museum resurrection / reopen a closed museum | Commercial (closed, stalled, struggling museums) — supporting the exhibit-repair offer, not a Tier 1 phrase | `museum-resurrection.html` (not in nav/footer) | `museum-exhibit-repair.html`, contact |
 
 ### Extended topical list (essays & future content)
 
@@ -235,6 +236,7 @@ Peer cohorts in matrix: Lord Cultural Resources, AEA Consulting, JRA/RWS Global,
 | 2026-05-05 | Competitor matrix CSV cohorts; Lord + AEA rows. |
 | 2026-06-02 | **Tier 1 realignment:** commercial pillars own feasibility/strategic/master (not Museum School); five money keywords mapped; Cloudflare redirect table; Tier 2/3 split; remaining optimization checklist. |
 | 2026-06-02 | See [`docs/BUSINESS-AND-SEO-PLAYBOOK.md`](./BUSINESS-AND-SEO-PLAYBOOK.md) for full thread handoff and new-page pushback protocol. |
+| 2026-12-17 | Added `museum-resurrection.html` — closed, stalled, and struggling museums. Owner's advocate at $1,000 a day, built for about $300,000 projects. **Owner of:** *closed museum*, *museum resurrection*, *reopen a closed museum*. Supporting page for the exhibit-repair offer, not a Tier 1 URL, not in top nav or footer. Linked from `museum-exhibit-repair.html`. |
 | 2026-11-24 | Added `museum-exhibit-repair.html` — standalone offer page (broken museum exhibits, repair & upgrade for city/county museums; $10k–$30k + travel). **Owner of:** *broken museum exhibits*, *museum exhibit repair*. **Not** a Tier 1 competitor. Intentionally **not in top nav, not in footer**; in `sitemap.xml` only. Prompted by City of McDonough engagement. |
 | 2026-11-24 | Added **Owner keyword priority** (Priority A/B/C + Do NOT target list). Removed *museum exhibition design* and *interactive museum exhibits* from phase-2 targets. |
 | 2026-06-02 | Added Tier 2 `museum-staff-portal.html` — operating-museum handbook & staff portal (phase-2 keyword; links up to strategic planning & For Cities). |
